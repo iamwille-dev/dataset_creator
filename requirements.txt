@@ -1,0 +1,9 @@
+requests
+protobuf
+beautifulsoup4
+transformers
+torch
+tiktoken
+blobfile
+spacy
+nltk
